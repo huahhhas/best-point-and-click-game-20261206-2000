@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Marrow Bay</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14100c; height: 100%; }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif; color: #f4e3b8;
+  }
+  #game {
+    width: min(1280px, 100vw); height: auto; display: block;
+    background: #1b2a52; image-rendering: auto;
+  }
+  #underbar {
+    width: min(1280px, 100vw); display: flex; gap: 12px; align-items: center;
+    padding: 8px 4px; box-sizing: border-box; font-size: 14px; color: #b8a888;
+  }
+  #underbar button {
+    font-family: Georgia, serif; font-size: 14px; cursor: pointer;
+    background: #3a2c22; color: #f4e3b8; border: 1px solid #d9a441;
+    border-radius: 4px; padding: 6px 12px;
+  }
+  #underbar button:hover { background: #6b4a2f; }
+  #underbar .spacer { flex: 1; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="underbar">
+  <button id="mute-btn" type="button"><span id="mute-label">Sound: on (M)</span></button>
+  <button id="restart-btn" type="button">Restart (R)</button>
+  <span class="spacer"></span>
+  <span>The Last Light of Marrow Bay — click the glowing hotspots, use what you carry.</span>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
